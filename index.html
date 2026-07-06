@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MS Knowledge Subgraph — Cathy Liu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: Georgia, serif; max-width: 700px; margin: 0 auto;
+         padding: 2.5rem 1.5rem 4rem; line-height: 1.65; color: #222; background: #fff; }
+  h1, h2, h3 { font-family: -apple-system, system-ui, sans-serif; }
+  h1 { font-size: 1.45rem; margin-bottom: .2rem; }
+  .byline { font-family: system-ui, sans-serif; font-size: .85rem; color: #777; margin-bottom: 2rem; }
+  h2 { font-size: 1.1rem; margin-top: 2.5rem; border-bottom: 1px solid #eee; padding-bottom: .3rem; }
+  .note { background: #f6f6f4; border-left: 3px solid #999; padding: .8rem 1rem;
+          font-family: system-ui, sans-serif; font-size: .85rem; color: #444; margin: 1.2rem 0; }
+  .fig-row { display: flex; gap: 1.5rem; flex-wrap: wrap; margin: 1.2rem 0; }
+  .fig-row figure { flex: 1; min-width: 270px; margin: 0; }
+  .fig-row img { width: 100%; }
+  figcaption { font-family: system-ui, sans-serif; font-size: .78rem; color: #777; margin-top: .4rem; }
+  .code-wrap { overflow-x: auto; margin: 1rem 0; }
+  pre { white-space: pre; background: #f8f8f8; padding: 1rem; font-size: .8rem;
+        border-left: 3px solid #ddd; font-family: ui-monospace, Menlo, monospace; }
+  table { border-collapse: collapse; width: 100%; font-size: .88rem; margin: 1rem 0;
+          font-family: system-ui, sans-serif; }
+  td, th { padding: .4rem .7rem; border-bottom: 1px solid #eee; text-align: left; }
+  th { font-weight: 600; color: #555; }
+  a { color: #2255aa; }
+  .meta { font-family: system-ui, sans-serif; font-size: .8rem; color: #888;
+          margin-top: 3rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  .tag { display: inline-block; font-family: system-ui, sans-serif; font-size: .75rem;
+         background: #eef2f8; color: #2255aa; padding: .15rem .5rem;
+         border-radius: 3px; margin-right: .3rem; }
+</style>
+</head>
+<body>
+
+<h1>Building a Mini MS Knowledge Subgraph with OpenTargets + STRING</h1>
+<div class="byline">Cathy Liu · cathyliu014@gmail.com · personal exploratory project, June 2026</div>
+
+<span class="tag">knowledge graph</span>
+<span class="tag">multiple sclerosis</span>
+<span class="tag">network analysis</span>
+<span class="tag">Python</span>
+
+<p style="margin-top:1.2rem">
+This is a small self-directed project I put together after reading about
+<a href="https://baranzinilab.ucsf.edu/" target="_blank">the Baranzini Lab's</a> work on
+<a href="https://spoke.rbvi.ucsf.edu/" target="_blank">SPOKE</a> — a biomedical knowledge graph
+integrating 41+ databases to support precision medicine decisions. To understand the kind of
+data integration work SPOKE does, I built a minimal version: a heterogeneous MS subgraph from
+two real public APIs, analysed it for network structure, and asked what a graph-based view
+reveals that a simple gene list wouldn't.
+</p>
+
+<div class="note">
+<strong>What this is.</strong> A personal learning exercise, not novel research. All data is
+from public APIs (OpenTargets Platform v4, STRING v12). Analysis is exploratory; interpretations
+are mine alone and should not be read as clinical claims.
+</div>
+
+<h2>Data sources and graph construction</h2>
+
+<p>
+I queried two databases and integrated them into a single heterogeneous graph — the same
+multi-source integration logic that underlies SPOKE at much larger scale:
+</p>
+
+<table>
+<tr><th>Source</th><th>What I pulled</th><th>Edge type</th></tr>
+<tr><td><a href="https://platform.opentargets.org/" target="_blank">OpenTargets Platform</a></td>
+    <td>Top 50 MS-associated genes (MONDO:0005301), scored by genetic, expression, and literature evidence</td>
+    <td>DiseaseAssociatesGene</td></tr>
+<tr><td><a href="https://string-db.org/" target="_blank">STRING v12</a></td>
+    <td>Protein–protein interactions among those genes, combined score ≥ 0.7 (high confidence)</td>
+    <td>GeneInteractsGene</td></tr>
+</table>
+
+<p>The resulting graph has <strong>41 nodes</strong> (1 disease + 40 genes) and <strong>69 edges</strong>
+(40 disease–gene associations + 29 high-confidence PPI). Stored as GraphML; built with
+<a href="https://networkx.org/" target="_blank">NetworkX</a>.</p>
+
+<div class="code-wrap"><pre>
+# Query OpenTargets GraphQL for MS-associated genes
+OT_URL = "https://api.platform.opentargets.org/api/v4/graphql"
+resp = requests.post(OT_URL, json={"query": QUERY,
+    "variables": {"efoId": "MONDO_0005301", "size": 50}})
+
+# Query STRING for high-confidence PPI
+resp2 = requests.get("https://string-db.org/api/json/network",
+    params={"identifiers": genes, "species": 9606, "required_score": 700})
+
+# Build heterogeneous graph
+G.add_node("Multiple Sclerosis", node_type="Disease")
+for gene in ms_genes:
+    G.add_node(gene, node_type="Gene", ot_score=score)
+    G.add_edge("Multiple Sclerosis", gene, edge_type="DiseaseAssociatesGene")
+for ppi in string_results:
+    G.add_edge(ppi.gene_a, ppi.gene_b, edge_type="GeneInteractsGene")
+</pre></div>
+
+<h2>Results</h2>
+
+<div class="fig-row">
+  <figure>
+    <img src="network.svg?v=1" alt="MS knowledge subgraph network diagram">
+    <figcaption>Heterogeneous MS subgraph. Red = disease node; blue = genes (size proportional
+    to OpenTargets association score); solid edges = high-confidence PPI; dashed = disease–gene
+    associations. Only top-12 genes by score are labelled for readability.</figcaption>
+  </figure>
+  <figure>
+    <img src="hubs.svg?v=1" alt="Hub genes by PPI degree">
+    <figcaption>Top hub genes by PPI degree within the MS subgraph (STRING ≥ 0.7).
+    Red bars = OpenTargets score > 0.5, indicating genes with strong genetic evidence
+    <em>and</em> high network connectivity.</figcaption>
+  </figure>
+</div>
+
+<h2>What the graph structure reveals</h2>
+
+<p>
+The most striking finding is that the highest-degree hub genes are voltage-gated potassium
+channels — <em>KCNH2</em> (degree 8), <em>KCNA4</em> (6), <em>KCNA3</em>, <em>KCNA2</em>,
+<em>KCNA1</em> — forming a dense PPI cluster. This is not immediately obvious from a ranked
+gene list, but becomes visible as a structural motif in the graph. It aligns with established
+MS pharmacology: dalfampridine (4-aminopyridine) is an approved MS therapy that works
+precisely by blocking voltage-gated K⁺ channels to restore axonal conduction in
+demyelinated fibres.
+</p>
+
+<p>
+Separately, <em>TNFRSF1A</em> and <em>IL2RA</em> sit at lower degree but high OpenTargets
+scores — well-validated MS risk loci that connect to the immune arm of the graph rather than
+the neuronal arm. A SPOKE-style query could traverse from these nodes through the protein and
+pathway layers to identify approved drugs that modulate TNF or IL-2 signalling, potentially
+surfacing drug repurposing hypotheses.
+</p>
+
+<h2>Why this connects to the lab's work</h2>
+<ul>
+<li>The core task here — pulling heterogeneous data from multiple sources, normalising
+identifiers, and building a graph — is exactly what SPOKE's weekly rebuild pipeline does at
+larger scale (41 databases, 27M nodes). I want to contribute to that infrastructure.</li>
+<li>My recent project on
+<a href="https://liuzhitong330.github.io/tvb-llm-robust-neurostim/" target="_blank">LLM-guided
+epilepsy neurostimulation</a> used a RAG-based framework to query literature — a pattern very
+close to the lab's published
+<a href="https://pubmed.ncbi.nlm.nih.gov/39288310/" target="_blank">KG-RAG approach</a>
+(Soman et al., <em>Bioinformatics</em> 2024), where SPOKE is used to ground LLM prompts
+with structured biomedical knowledge.</li>
+<li>I'm interested in the clinical translation side too: using patient EHR embeddings on
+knowledge graphs to support diagnostic and treatment decisions, which is the direction the
+lab is moving toward with SPOKE.</li>
+</ul>
+
+<h2>Methods</h2>
+<p>
+Data retrieved June 2026. OpenTargets Platform v4 GraphQL API, disease ID MONDO:0005301
+(multiple sclerosis). STRING v12 JSON API, human (taxon 9606), combined score ≥ 0.7.
+Graph built with NetworkX 3.x, visualised with matplotlib. Code:
+<a href="build_graph.py">build_graph.py</a>, <a href="make_figures.py">make_figures.py</a>.
+Full graph: <a href="ms_subgraph.graphml">ms_subgraph.graphml</a>.
+</p>
+
+<div class="meta">
+Cathy Liu — cathyliu014@gmail.com | 415-216-3799<br>
+<a href="https://liuzhitong330.github.io/tvb-llm-robust-neurostim/" target="_blank">Epilepsy neurostimulation project</a> ·
+<a href="https://arxiv.org/abs/2606.04339" target="_blank">arXiv:2606.04339</a>
+</div>
+
+</body>
+</html>

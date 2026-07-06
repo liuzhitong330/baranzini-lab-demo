@@ -1,0 +1,51 @@
+gene_symbol	gene_name	biotype	ot_score	genetic_score	expression_score	literature_score
+NR3C1	nuclear receptor subfamily 3 group C member 1	protein_coding	0.6867			0.4685
+TNFRSF1A	TNF receptor superfamily member 1A	protein_coding	0.6647	0.8134		0.1889
+IL2RA	interleukin 2 receptor subunit alpha	protein_coding	0.6565	0.6709		0.7267
+KEAP1	kelch like ECH associated protein 1	protein_coding	0.6379	0.2479		0.0772
+S1PR1	sphingosine-1-phosphate receptor 1	protein_coding	0.6094			0.2136
+S1PR5	sphingosine-1-phosphate receptor 5	protein_coding	0.6085	0.0436		0.0933
+IFNAR1	interferon alpha and beta receptor subunit 1	protein_coding	0.6081			0.1631
+MS4A1	membrane spanning 4-domains A1	protein_coding	0.6076			0.1833
+IFNAR2	interferon alpha and beta receptor subunit 2	protein_coding	0.6064			0.1071
+S1PR2	sphingosine-1-phosphate receptor 2	protein_coding	0.6035			0.142
+KCNH8	potassium voltage-gated channel subfamily H member 8	protein_coding	0.6033	0.0904		
+S1PR3	sphingosine-1-phosphate receptor 3	protein_coding	0.6015			0.0759
+ITGA4	integrin subunit alpha 4	protein_coding	0.6006			0.1699
+S1PR4	sphingosine-1-phosphate receptor 4	protein_coding	0.6004			0.0408
+DHODH	dihydroorotate dehydrogenase (quinone)	protein_coding	0.6001			0.3127
+KCNA1	potassium voltage-gated channel subfamily A member 1	protein_coding	0.5992			0.0698
+KCNQ1	potassium voltage-gated channel subfamily Q member 1	protein_coding	0.5982			
+ITGB1	integrin subunit beta 1	protein_coding	0.598			0.0888
+KCNA3	potassium voltage-gated channel subfamily A member 3	protein_coding	0.5974			0.2572
+ITGB7	integrin subunit beta 7	protein_coding	0.5953			
+KCNH7	potassium voltage-gated channel subfamily H member 7	protein_coding	0.5925			0.0942
+KCNQ5	potassium voltage-gated channel subfamily Q member 5	protein_coding	0.5916			0.0654
+KCNA4	potassium voltage-gated channel subfamily A member 4	protein_coding	0.5907			0.037
+KCNA2	potassium voltage-gated channel subfamily A member 2	protein_coding	0.5905			0.0304
+KCND3	potassium voltage-gated channel subfamily D member 3	protein_coding	0.5904			0.0265
+KCNH2	potassium voltage-gated channel subfamily H member 2	protein_coding	0.5902			0.0182
+KCND2	potassium voltage-gated channel subfamily D member 2	protein_coding	0.59			0.0122
+KCNA5	potassium voltage-gated channel subfamily A member 5	protein_coding	0.59			0.0122
+HMGCR	3-hydroxy-3-methylglutaryl-CoA reductase	protein_coding	0.5897			0.1547
+KCNH5	potassium voltage-gated channel subfamily H member 5	protein_coding	0.5896			
+KCNV2	potassium voltage-gated channel modifier subfamily V member 2	protein_coding	0.5896			
+KCNG2	potassium voltage-gated channel modifier subfamily G member 2	protein_coding	0.5896			
+KCNV1	potassium voltage-gated channel modifier subfamily V member 1	protein_coding	0.5896			
+KCNG4	potassium voltage-gated channel modifier subfamily G member 4	protein_coding	0.5896			
+KCNS1	potassium voltage-gated channel modifier subfamily S member 1	protein_coding	0.5896			
+KCNS2	potassium voltage-gated channel modifier subfamily S member 2	protein_coding	0.5896			
+KCNA10	potassium voltage-gated channel subfamily A member 10	protein_coding	0.5896			
+KCNB2	potassium voltage-gated channel subfamily B member 2	protein_coding	0.5896			
+KCNC4	potassium voltage-gated channel subfamily C member 4	protein_coding	0.5896			
+KCNC3	potassium voltage-gated channel subfamily C member 3	protein_coding	0.5896			
+KCNB1	potassium voltage-gated channel subfamily B member 1	protein_coding	0.5896			
+KCNS3	potassium voltage-gated channel modifier subfamily S member 3	protein_coding	0.5896			
+KCNG1	potassium voltage-gated channel modifier subfamily G member 1	protein_coding	0.5896			
+KCNC2	potassium voltage-gated channel subfamily C member 2	protein_coding	0.5896			
+KCNH1	potassium voltage-gated channel subfamily H member 1	protein_coding	0.5896			
+KCNQ4	potassium voltage-gated channel subfamily Q member 4	protein_coding	0.5896			
+KCNH3	potassium voltage-gated channel subfamily H member 3	protein_coding	0.5896			
+KCNH6	potassium voltage-gated channel subfamily H member 6	protein_coding	0.5896			
+KCNQ2	potassium voltage-gated channel subfamily Q member 2	protein_coding	0.5896			
+KCND1	potassium voltage-gated channel subfamily D member 1	protein_coding	0.5896			

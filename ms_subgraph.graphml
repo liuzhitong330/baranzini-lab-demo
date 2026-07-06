@@ -1,0 +1,492 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="combined_score" attr.type="double" />
+  <key id="d5" for="edge" attr.name="score" attr.type="double" />
+  <key id="d4" for="edge" attr.name="edge_type" attr.type="string" />
+  <key id="d3" for="node" attr.name="ot_score" attr.type="double" />
+  <key id="d2" for="node" attr.name="biotype" attr.type="string" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Multiple Sclerosis">
+      <data key="d0">Disease</data>
+      <data key="d1">Multiple Sclerosis</data>
+    </node>
+    <node id="NR3C1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6867</data>
+    </node>
+    <node id="TNFRSF1A">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6647</data>
+    </node>
+    <node id="IL2RA">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6565</data>
+    </node>
+    <node id="KEAP1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6379</data>
+    </node>
+    <node id="S1PR1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6094</data>
+    </node>
+    <node id="S1PR5">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6085</data>
+    </node>
+    <node id="IFNAR1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6081</data>
+    </node>
+    <node id="MS4A1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6076</data>
+    </node>
+    <node id="IFNAR2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6064</data>
+    </node>
+    <node id="S1PR2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6035</data>
+    </node>
+    <node id="KCNH8">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6033</data>
+    </node>
+    <node id="S1PR3">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6015</data>
+    </node>
+    <node id="ITGA4">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6006</data>
+    </node>
+    <node id="S1PR4">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6004</data>
+    </node>
+    <node id="DHODH">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.6001</data>
+    </node>
+    <node id="KCNA1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5992</data>
+    </node>
+    <node id="KCNQ1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5982</data>
+    </node>
+    <node id="ITGB1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.598</data>
+    </node>
+    <node id="KCNA3">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5974</data>
+    </node>
+    <node id="ITGB7">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5953</data>
+    </node>
+    <node id="KCNH7">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5925</data>
+    </node>
+    <node id="KCNQ5">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5916</data>
+    </node>
+    <node id="KCNA4">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5907</data>
+    </node>
+    <node id="KCNA2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5905</data>
+    </node>
+    <node id="KCND3">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5904</data>
+    </node>
+    <node id="KCNH2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5902</data>
+    </node>
+    <node id="KCND2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.59</data>
+    </node>
+    <node id="KCNA5">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.59</data>
+    </node>
+    <node id="HMGCR">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5897</data>
+    </node>
+    <node id="KCNH5">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNV2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNG2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNV1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNG4">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNS1">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNS2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNA10">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNB2">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNC4">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <node id="KCNC3">
+      <data key="d0">Gene</data>
+      <data key="d2">protein_coding</data>
+      <data key="d3">0.5896</data>
+    </node>
+    <edge source="Multiple Sclerosis" target="NR3C1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6867</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="TNFRSF1A">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6647</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="IL2RA">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6565</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KEAP1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6379</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="S1PR1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6094</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="S1PR5">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6085</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="IFNAR1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6081</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="MS4A1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6076</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="IFNAR2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6064</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="S1PR2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6035</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNH8">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6033</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="S1PR3">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6015</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="ITGA4">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6006</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="S1PR4">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6004</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="DHODH">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.6001</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNA1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5992</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNQ1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5982</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="ITGB1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.598</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNA3">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5974</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="ITGB7">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5953</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNH7">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5925</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNQ5">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5916</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNA4">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5907</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNA2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5905</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCND3">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5904</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNH2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5902</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCND2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.59</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNA5">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.59</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="HMGCR">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5897</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNH5">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNV2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNG2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNV1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNG4">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNS1">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNS2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNA10">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNB2">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNC4">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="Multiple Sclerosis" target="KCNC3">
+      <data key="d4">DiseaseAssociatesGene</data>
+      <data key="d5">0.5896</data>
+    </edge>
+    <edge source="TNFRSF1A" target="IL2RA">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.763</data>
+    </edge>
+    <edge source="S1PR1" target="S1PR4">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.948</data>
+    </edge>
+    <edge source="IFNAR1" target="IFNAR2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.999</data>
+    </edge>
+    <edge source="ITGA4" target="ITGB7">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.999</data>
+    </edge>
+    <edge source="ITGA4" target="ITGB1">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.999</data>
+    </edge>
+    <edge source="KCNA1" target="KCNA4">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.987</data>
+    </edge>
+    <edge source="KCNA1" target="KCNA3">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.966</data>
+    </edge>
+    <edge source="KCNA1" target="KCNA10">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.728</data>
+    </edge>
+    <edge source="KCNA1" target="KCNA2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.995</data>
+    </edge>
+    <edge source="KCNQ1" target="KCNQ5">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.972</data>
+    </edge>
+    <edge source="KCNQ1" target="KCNH2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.983</data>
+    </edge>
+    <edge source="ITGB1" target="ITGB7">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.913</data>
+    </edge>
+    <edge source="KCNA3" target="KCNA5">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.765</data>
+    </edge>
+    <edge source="KCNA3" target="KCNH2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.805</data>
+    </edge>
+    <edge source="KCNA3" target="KCNA4">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.722</data>
+    </edge>
+    <edge source="KCNA3" target="KCNA2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.934</data>
+    </edge>
+    <edge source="KCNA4" target="KCNA5">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.743</data>
+    </edge>
+    <edge source="KCNA4" target="KCNH2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.713</data>
+    </edge>
+    <edge source="KCNA4" target="KCND3">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.748</data>
+    </edge>
+    <edge source="KCNA4" target="KCNA2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.983</data>
+    </edge>
+    <edge source="KCNA2" target="KCNA5">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.982</data>
+    </edge>
+    <edge source="KCNA2" target="KCNH2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.816</data>
+    </edge>
+    <edge source="KCND3" target="KCNH2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.855</data>
+    </edge>
+    <edge source="KCND3" target="KCND2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.932</data>
+    </edge>
+    <edge source="KCNH2" target="KCNA5">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.865</data>
+    </edge>
+    <edge source="KCNH2" target="KCNC4">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.764</data>
+    </edge>
+    <edge source="KCNH2" target="KCND2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.798</data>
+    </edge>
+    <edge source="KCNS1" target="KCNB2">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.709</data>
+    </edge>
+    <edge source="KCNC4" target="KCNC3">
+      <data key="d4">GeneInteractsGene</data>
+      <data key="d6">0.74</data>
+    </edge>
+  </graph>
+</graphml>
